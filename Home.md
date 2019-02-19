@@ -1,4 +1,5 @@
 Welcome to the grafo_analisis_musical wiki!
+Documentation in english soon...
 
 **Atributos del grafo analítico.**
 * Nombre del atributo: descripción
