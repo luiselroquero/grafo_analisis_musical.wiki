@@ -1,9 +1,11 @@
-<iframe width="560" height="315" src="https://www.youtube.com/embed/mQVftYFFHZo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+Los siguientes videos tienen como propósito ilustrar el uso de la herramienta.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/G_IO3V8XzGs" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://www.youtube.com/embed/mQVftYFFHZo
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/SvAk6L0TAaI" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://www.youtube.com/embed/G_IO3V8XzGs
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/wZZQjC4ABRM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://www.youtube.com/embed/SvAk6L0TAaI
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/QCRiLIsXqCg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://www.youtube.com/embed/wZZQjC4ABRM
+
+https://www.youtube.com/embed/QCRiLIsXqCg
