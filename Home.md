@@ -1,8 +1,7 @@
 Welcome to the grafo_analisis_musical wiki!
 Documentation in english soon...
 
-**Atributos del grafo analítico.**
-* Nombre del atributo: descripción
+**Atributos del grafo analítico.** Nombre del atributo: descripción
 * listado: lista de los conjuntos en notación de music21
 * archivo: archivo xml cargado con la segmentación definida por el analista en un pro-grama de notación como Finale, Sibelius o MuseScore.
 * vertices: listado de nodos/conjunto que se encuentran en el archivo cargado.
