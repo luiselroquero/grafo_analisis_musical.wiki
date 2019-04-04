@@ -17,7 +17,7 @@ For English Documentation ------>
 
 **Método**: descripción
 * **__init__**: otorga un valor inicial a los atributos, de tal manera que se garanti-ce la existencia de un objeto nuevo.
-cargar_archivo	Abre una ventana de diálogo para encontrar el archivo XML con la información definida por el analista como segmentación.
+* **cargar_archivo:** Abre una ventana de diálogo para encontrar el archivo XML con la información definida por el analista como segmentación.
 * **generar_nodo(listado, index)**: listado: conjunto en formato Music21 o como lista de elementos en números MIDI.
 index: número de identidad. Este método crea un nodo/conjunto a partir de las informaciones suministradas. 
 * **confirmar_inclusion(conjunto)**:	conjunto: es un listado de elementos o un acorde Music21. Con este método se realiza una búsqueda en los nodos/conjunto previamente añadidos para determinar si el conjunto que se ingre-sa ya ha sido añadido o no. **Valor de retorno**: -1 si no ha sido añadido o el número de identi-dad en caso de ya existir el conjunto en el listado de no-dos/conjunto.
