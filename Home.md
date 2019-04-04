@@ -1,5 +1,6 @@
 Welcome to the grafo_analisis_musical wiki!
-Documentation in english soon...
+
+For English Documentation ------>
 
 **Atributos del grafo analítico.** Nombre del atributo: descripción
 * listado: lista de los conjuntos en notación de music21
